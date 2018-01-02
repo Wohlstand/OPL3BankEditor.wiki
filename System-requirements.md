@@ -4,7 +4,7 @@ OPL3 Bank Editor has two variants: with emulator usage and with usage of real OP
 * Operating system
     * **Linux** Ubuntu, Debian, Mint, CentOS, OpenSUSE
     * **Windows** XP / Vista / 7 / 8 / 8.1 / 10
-    * **macOS** 10.9 и выше
+    * **macOS** 10.9 or higher
 * We are recommending a CPU with ~2 Ghz or higher for a stable playback of emulated sound
 * 256 MB RAM
 * Sound card
