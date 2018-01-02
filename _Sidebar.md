@@ -1,0 +1,19 @@
+* **English**
+   * [[Description]]
+   * [[GUI]]
+   * [[FM Instruments of OPL3 chip]]
+   * [[About bank and instrument formats]]
+   * Import and export
+      * [[Import instruments and banks]]
+      * [[Instruments export]]
+   * [[Multi-banks (GS/XG standards support)|Multi-banks]]
+
+* **Русский**
+   * [[Описание]]
+   * [[Интерфейс]]
+   * [[ЧМ-инструменты чипа OPL3]]
+   * [[О форматах банков и инструментов]]
+   * Импорт и экспорт
+      * [[Импорт инструментов и банков]]
+      * [[Экспорт инструментов]]
+   * [[Мульти-банк (Подержка стандартов GS/XG)|Мульти-банк]]
