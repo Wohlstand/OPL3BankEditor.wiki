@@ -1,5 +1,7 @@
 * **English**
    * [[Description]]
+      * [[System requirements]]
+      * [[Building from sources]]
    * [[GUI]]
    * [[FM Instruments of OPL3 chip]]
    * [[About bank and instrument formats]]
@@ -10,6 +12,8 @@
 
 * **Русский**
    * [[Описание]]
+      * [[Системные требования]]
+      * [[Сборка из исходников]]
    * [[Интерфейс]]
    * [[ЧМ-инструменты чипа OPL3]]
    * [[О форматах банков и инструментов]]
