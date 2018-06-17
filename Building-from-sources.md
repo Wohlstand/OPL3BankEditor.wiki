@@ -11,11 +11,11 @@ Check for existing builds in [Downloads](https://github.com/Wohlstand/OPL3BankEd
 As of OPL3BankEditor version 1.5, the source tree contains two build methods which serve different purposes.
 
 * a CMake build system for modern computers (Qt version = 5)
-* a QMake build system (Qt version = 4)
+* a QMake build system (Qt versions both 5 and 4)
 
 In most cases, you should favor the CMake build. It enables to obtain some features not necessarily accessible in the QMake build. It has a dynamic detection of audio libraries, so it can enable a Jack build for CAM usage on GNU/Linux.
 
-If you wish to obtain a build for Qt 4, use QMake. This permits backwards compatibility up to Windows 98.
+If you wish to obtain a build for Qt 4, use QMake. This permits backwards compatibility up to Windows 98 (Qt 4.4.3 last that support Windows 98).
 This build method is also the one which permits to drive a real hardware chip based on the OPL proxy.
 
 # Building with CMake
