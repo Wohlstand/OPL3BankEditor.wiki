@@ -18,6 +18,13 @@ In most cases, you should favor the CMake build. It enables to obtain some featu
 If you wish to obtain a build for Qt 4, use QMake. This permits backwards compatibility up to Windows 98 (Qt 4.4.3 last that support Windows 98).
 This build method is also the one which permits to drive a real hardware chip based on the OPL proxy.
 
+# Before build
+Until begin the build, be sure you have also cloned submodules!
+```bash
+git submodule init
+git submodule update
+```
+
 # Building with CMake
 
 Navigate to the project directory in a terminal and follow this build procedure.
